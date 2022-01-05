@@ -7,25 +7,34 @@ description: >- # this means to ignore newlines until "baseurl:"
   Sensibiliser le public.
 
 # Contact information
-street_address: 1950 route de Saint Romain
-city: Saint Barthélémy le plain
+street_address: La Chossonnière
+city: Corrance
 state: Rhône Alpes
-zip_code: 07300
+zip_code: 42360
 country: France
 phone: (33) 608 286 626
 email: info@laama.org
 
 # Social settings
-discord_url: https://discord.com/
 facebook_url: https://www.facebook.com/LAAMA-392548667977247/
 helloasso_url: https://www.helloasso.com/associations/laama
 instagram_url: https://www.instagram.com/laama_refuge/
 twitter_url: https://twitter.com/
 
 # Optional elements
-logo_url: assets/images/logo.png
-legal_terms_url: legal-terms
-privacy_policy_url: privacy-policy
+logo: /assets/images/logo.png
+favicon: /assets/images/favicon.ico
+legal_terms:
+  url: /en/legal-terms/
+privacy_policy:
+  url: /en/privacy-policy/
+  third_party:
+    hosting: github
+
+# Recaptcha in forms
+recaptcha:
+  sitekey: 6Lc1dcgUAAAAADahcuY9cIFM4iKqezKYOgfO_-Cw
+  secretkey: 
 
 # Collections
 collections:
@@ -71,15 +80,17 @@ defaults:
 
 # Build settings
 theme: jekyll-theme-twenty
+permalink: pretty
 markdown: kramdown
 sass:
+  sourcemap: never
   style: compressed
+plugins:
+  - jekyll-seo-tag
 
 # Publication settings
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://apehex.github.io/laama/" # the base hostname & protocol for your site, e.g. http://example.com
-permalink: pretty
+url: "http://127.0.0.1:4000" # the base hostname & protocol for your site, e.g. http://example.com
 author: apehex
 
 # Exclude from processing
-exlude: [".sass-cache/"]

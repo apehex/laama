@@ -1,0 +1,96 @@
+# Site settings
+title: Laama
+subtitle: Lieu d'Accueil pour Animaux Maltraités et Abandonnés
+description: >- # this means to ignore newlines until "baseurl:"
+  Un refuge pour recueillir les animaux abandonnés, saisis de justice, réhabilités de laboratoire.
+  Former les professionnels du milieu animal.
+  Sensibiliser le public.
+
+# Contact information
+street_address: La Chossonnière
+city: Corrance
+state: Rhône Alpes
+zip_code: 42360
+country: France
+phone: (33) 608 286 626
+email: info@laama.org
+
+# Social settings
+facebook_url: https://www.facebook.com/LAAMA-392548667977247/
+helloasso_url: https://www.helloasso.com/associations/laama
+instagram_url: https://www.instagram.com/laama_refuge/
+twitter_url: https://twitter.com/
+
+# Optional elements
+logo: /assets/images/logo.png
+favicon: /assets/images/favicon.ico
+legal_terms:
+  url: /en/legal-terms/
+privacy_policy:
+  url: /en/privacy-policy/
+  third_party:
+    hosting: github
+
+# Recaptcha in forms
+recaptcha:
+  sitekey: 6Lc1dcgUAAAAADahcuY9cIFM4iKqezKYOgfO_-Cw
+  secretkey: 
+
+# Collections
+collections:
+  about-us:
+    output: true
+  help-us:
+    output: true
+  our-refuge:
+    output: true
+  the-project:
+    output: true
+  the-rescued:
+    output: true
+  articles:
+    output: false
+  redirects:
+    output: true
+    permalink: /:path/
+
+# Default settings
+defaults:
+  -
+    scope:
+      type: "redirects"
+    values:
+      layout: "redirect"
+      lang: "x-default"
+  -
+    scope:
+      path: ""
+    values:
+      menu: default
+  -
+    scope:
+      path: "en"
+    values:
+      lang: "en"
+  -
+    scope:
+      path: "fr"
+    values:
+      lang: "fr"
+
+# Build settings
+theme: jekyll-theme-twenty
+permalink: pretty
+markdown: kramdown
+sass:
+  sourcemap: never
+  style: compressed
+plugins:
+  - jekyll-seo-tag
+
+# Publication settings
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://apehex.github.io/laama/" # the base hostname & protocol for your site, e.g. http://example.com
+author: apehex
+
+# Exclude from processing
